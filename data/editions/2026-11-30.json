@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "reportType": "weekly",
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T01:28:08Z",
+  "generatedAt": "2026-11-30T06:38:31.134Z",
   "window": {
     "start": "2026-11-23T09:17:38+08:00",
     "end": "2026-11-30T09:17:38+08:00"
   },
   "status": "partial",
-  "limitations": "本期已核实7条新闻。FTC原始公告链接返回404，Adobe数据页面读取超时，部分平台官方新闻列表未能完整载入；相关内容采用已打开核实的可靠行业媒体报道，未完成全部重点官方来源覆盖。媒体来源不代表已核实对应官方原文。",
+  "limitations": "本期精选8条新闻，已补充欧盟委员会11月26日Temu整改承诺摘要。FTC原始公告链接返回404，Adobe数据页面读取超时，部分平台官方新闻列表未能完整载入；相关内容采用已打开核实的可靠行业媒体报道，未完成全部重点官方来源覆盖。媒体来源不代表已核实对应官方原文。",
   "categories": [
     {
       "id": "platform",
@@ -112,6 +112,24 @@
       "id": "policy",
       "status": "updates",
       "items": [
+        {
+          "id": "temu-eu-consumer-protection-commitments",
+          "title": "Temu向欧盟消费者保护机构作出整改承诺，涉及退款、评价及促销",
+          "summary": "欧盟委员会11月26日整改承诺摘要显示，Temu承诺在14天内处理退款、加强虚假评价识别、清晰展示折扣及税费，并取消强制游戏化入口和施压式促销。此项消费者保护执法与针对Temu的《数字服务法》程序分别进行。",
+          "publishedAt": "2026-11-26",
+          "publicationPrecision": "date",
+          "publicationKind": "published",
+          "sourceTimezone": null,
+          "subjects": [
+            "Temu",
+            "欧盟委员会",
+            "消费者保护合作网络CPC",
+            "欧盟及欧洲经济区市场"
+          ],
+          "source": "欧盟委员会（Temu整改承诺摘要，11月26日）",
+          "sourceType": "official",
+          "url": "https://commission.europa.eu/live-work-travel-eu/consumer-rights-and-complaints/enforcement-consumer-protection/coordinated-actions/market-places-and-digital-services_en"
+        },
         {
           "id": "shein-ftc-proposed-settlement",
           "title": "SHEIN拟支付1亿美元，解决FTC有关配送及评价管理的指控",
