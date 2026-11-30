@@ -59,7 +59,7 @@
     $('status-dot').classList.toggle('published', report.status === 'complete');
     $('total-count').textContent = `${total} 条`;
     document.title = `${report.date} · YunShip${weekly ? '一周跨境回顾' : '每日跨境速报'}`;
-    const periodNote = weekly ? '本期为过去一周回顾，按原文发布日期筛选。仅标注日期的来源不补写具体时刻；后续每日速报仍监测最近24小时。' : '';
+    const periodNote = weekly ? '本期为过去一周回顾，按原文发布日期筛选。仅标注日期的来源不补写具体时刻。每周一北京时间09:00开始收集并核实过去7天的新闻，完成后更新网页。' : '';
     notice(periodNote + (report.status === 'partial' ? `本期为部分检索结果。${report.limitations}` : ''));
     $('latest-button').hidden = report.date === state.editions[0]?.date;
     renderContents(report); renderSections(report);

@@ -2,6 +2,14 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "date": "2026-11-30",
+      "reportType": "weekly",
+      "total": 7,
+      "status": "partial",
+      "generatedAt": "2026-11-30T01:28:08Z",
+      "path": "./data/editions/2026-11-30.json"
+    },
+    {
       "date": "2026-11-23",
       "reportType": "weekly",
       "total": 10,
